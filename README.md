@@ -1,8 +1,8 @@
 # 🛒 Desafio de QA: Planejamento de Testes de E-commerce (SwagLabs)
 
-![Status]https://img.shields.io/badge/Status-Conclu%C3%ADdo-green
-![Skill]https://img.shields.io/badge/Skill-Manual%20Testing-blue
-![Methodology]https://img.shields.io/badge/Methodology-Agile%20%2F%20Scrum-orange
+![Status] https://img.shields.io/badge/Status-Conclu%C3%ADdo-green
+![Skill] https://img.shields.io/badge/Skill-Manual%20Testing-blue
+![Methodology] https://img.shields.io/badge/Methodology-Agile%20%2F%20Scrum-orange
 
 ## 📝 Sobre o Projeto
 Este repositório contém a entrega do desafio de projeto focado em **Testes Manuais Funcionais** e **Processos Ágeis**. 
